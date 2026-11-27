@@ -1,5 +1,7 @@
 # A ternary Legendre pair of length 38
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24593589.svg)](https://doi.org/10.5281/zenodo.24593589)
+
 **Result.** This repository exhibits a **ternary Legendre pair of length ℓ = 38**, together with
 three independent verifications. This resolves the smallest open case of **Conjecture 10** of
 Kotsireas, Liu & Winterhof, *"k-ary Legendre pairs"* ([arXiv:2611.31067](https://arxiv.org/abs/2611.31067)),
@@ -79,6 +81,11 @@ run, and this writeup prepared, with an AI agent system directed by the author. 
 by exhaustive computer search. Crucially, **nothing here asks the reader to trust that process**:
 the result is a pair of finite strings, and every claim about them is independently machine-checkable
 by the scripts in this repository (`verify.py`, `check38.gp`), in exact arithmetic, in seconds.
+
+
+## Citation
+
+Michael Hamor, *A ternary Legendre pair of length 38*, 2026. Zenodo. Concept DOI (always latest): [10.5281/zenodo.24593589](https://doi.org/10.5281/zenodo.24593589); this version (v1.1): [10.5281/zenodo.24593590](https://doi.org/10.5281/zenodo.24593590).
 
 ## Files
 
