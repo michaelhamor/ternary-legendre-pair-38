@@ -1,0 +1,12 @@
+p=10 case (6,0): store Dnecklaces=9 stream Dnecklaces=1
+store: leaves(PSD ok)=14040 entries=10
+stream: leaves(PSD ok)=4200 ; pairs=160
+p=10 case (5,1): store Dnecklaces=9 stream Dnecklaces=1
+store: leaves(PSD ok)=15480 entries=80
+stream: leaves(PSD ok)=3276 ; pairs=48
+p=10 case (4,2): store Dnecklaces=9 stream Dnecklaces=5
+store: leaves(PSD ok)=17712 entries=470
+stream: leaves(PSD ok)=13160 ; pairs=0
+p=10 case (3,3): store Dnecklaces=4 stream Dnecklaces=12
+store: leaves(PSD ok)=8964 entries=937
+stream: leaves(PSD ok)=26892 ; pairs=416

@@ -6,8 +6,11 @@
 three independent verifications. This resolves the smallest open case of **Conjecture 10** of
 Kotsireas, Liu & Winterhof, *"k-ary Legendre pairs"* ([arXiv:2611.31067](https://arxiv.org/abs/2611.31067)),
 which asks whether ternary Legendre pairs exist for every admissible length ℓ ≡ −1 (mod 3).
+A complete census, confirmed by two independent enumerations, finds **exactly five** inequivalent
+such pairs.
 
-*Author:* Michael Hamor · *Date:* 2026-11-27 · *Status:* existence certified (see **Scope** below).
+*Author:* Michael Hamor · *Date:* 2026-11-27 · *Status:* existence certified; census complete —
+**exactly five** inequivalent pairs, independently confirmed (see **Scope** below).
 
 ---
 
@@ -51,13 +54,30 @@ where `PAF(X, s) = Σ_j X_j · conj(X_{j+s})`, indices mod ℓ. The pair above s
 All three agree. The existence of the pair does not depend on the search that found it: anyone can
 re-run the checks above on the two strings.
 
-## Scope — what is and is not claimed here
+## Scope — the census
 
-- **Claimed:** a ternary Legendre pair of length 38 **exists** (the pair above, certified three ways).
-- **Not claimed here:** completeness of the ℓ = 38 census. A search returned five inequivalent
-  classes (`classes38_annotated.txt`), but the *"exactly five"* claim is a single-implementation
-  result and is **deliberately withheld** pending an independent second enumeration. The existence
-  result stands on its own and does not rely on it.
+- **Claimed:** there are **exactly five inequivalent ternary Legendre pairs of length 38**, up to the
+  natural equivalence (independent cyclic shift and conjugate-reversal of each component, a common
+  multiplier `j → t·j (mod 38)` with `gcd(t,38)=1`, common conjugation `r → −r (mod 3)`, and swap
+  `A ↔ B`). The pair above is one of the five; all five are listed in `classes38_annotated.txt` and
+  `classes38_indep.txt`, each exact-verified.
+- **How the count is established.** Two independent enumerations agree on the same five: the original
+  compression search, and a from-scratch re-implementation (`census-independent/`) using a two-sided
+  PSD filter and exact `ℤ[ω]` join keys. Both are cross-validated against a **zero-compression brute
+  force** at lengths 14 and 20 — which shares none of the compression math — and they agree
+  case-by-case on the raw counts at length 38 (48 raw pairs → 5 classes). The independent run also
+  caught and fixed a bug in its own fold arithmetic, via the length-20 cross-check, *before* the
+  length-38 run.
+- **Honest limit.** A direct from-scratch brute force at length 38 is infeasible (`3^38` is
+  astronomically large), so the length-38 compression is validated *transitively* — by the two
+  independent implementations, the brute-force agreement at lengths 14 and 20, and the exact per-case
+  match — not by brute-forcing length 38 itself. Completeness also rests on analytic facts: the
+  composition must be `(12, 13, 13)` (2 is not a Loeschian number, so both components are balanced),
+  the seven balanced cases `(n2A, n2B)` exhaust all pairs, the PSD prune (with a `+1e-6` slack) can
+  only admit extra candidates and never drop a valid one, and every surviving candidate gets an exact
+  full-PAF re-check. The full argument is in `census-independent.md`.
+
+Existence (the pair itself) is independent of all of this: it rests only on the three checks above.
 
 ## Context
 
@@ -94,4 +114,7 @@ Michael Hamor, *A ternary Legendre pair of length 38*, 2026. Zenodo. Concept DOI
 | `pair38.txt` | the pair `A` (line 1), `B` (line 2) |
 | `verify.py` | exact ℤ[ω] verifier + float cross-check + `selftest` |
 | `check38.gp` | independent PARI/GP verifier |
-| `classes38_annotated.txt` | the five classes found (census completeness **not** claimed) |
+| `classes38_annotated.txt` | the **five** inequivalent pairs (original search) |
+| `classes38_indep.txt` | the same five, from the independent enumeration |
+| `census-independent.md` | full census write-up: method, equivalence, counts, caveats |
+| `census-independent/` | the independent census code (`brute.c`, `mitm.c`, tests, l=14/20 validation) |

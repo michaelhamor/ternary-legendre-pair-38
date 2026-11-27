@@ -1,0 +1,9 @@
+p=7 case (4,0): store Dnecklaces=5 stream Dnecklaces=1
+store: leaves(PSD ok)=420 entries=0
+stream: leaves(PSD ok)=210 ; pairs=0
+p=7 case (3,1): store Dnecklaces=5 stream Dnecklaces=1
+store: leaves(PSD ok)=480 entries=36
+stream: leaves(PSD ok)=150 ; pairs=48
+p=7 case (2,2): store Dnecklaces=3 stream Dnecklaces=3
+store: leaves(PSD ok)=333 entries=81
+stream: leaves(PSD ok)=333 ; pairs=48
