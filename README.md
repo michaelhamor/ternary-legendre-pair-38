@@ -105,7 +105,7 @@ by the scripts in this repository (`verify.py`, `check38.gp`), in exact arithmet
 
 ## Citation
 
-Michael Hamor, *A ternary Legendre pair of length 38*, 2026. Zenodo. Concept DOI (always latest): [10.5281/zenodo.24593589](https://doi.org/10.5281/zenodo.24593589); this version (v1.1): [10.5281/zenodo.24593590](https://doi.org/10.5281/zenodo.24593590).
+Michael Hamor, *A ternary Legendre pair of length 38*, 2026. Zenodo. Concept DOI (always latest): [10.5281/zenodo.24593589](https://doi.org/10.5281/zenodo.24593589); this version (v1.2): [10.5281/zenodo.24601263](https://doi.org/10.5281/zenodo.24601263).
 
 ## Files
 
