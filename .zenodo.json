@@ -1,0 +1,7 @@
+{
+  "title": "Ternary Legendre pair of length 38",
+  "upload_type": "dataset",
+  "creators": [{"name": "Hamor, Michael"}],
+  "description": "A ternary Legendre pair of length 38, resolving the smallest open case of Conjecture 10 of Kotsireas, Liu and Winterhof, k-ary Legendre pairs (arXiv:2611.31067), with independent verifications and a complete census: exactly five inequivalent pairs. First released 2026-11-27. This version changes only the author metadata.",
+  "related_identifiers": [{"identifier": "arXiv:2611.31067", "relation": "references", "scheme": "arxiv"}]
+}
